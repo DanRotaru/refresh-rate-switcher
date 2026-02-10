@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "m96vzlJM9Uo=",
+  "success": true,
+  "projectFilePath": "D:\\source\\RefreshRateSwitcher\\RefreshRateSwitcher.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dan\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.22\\microsoft.net.illink.tasks.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

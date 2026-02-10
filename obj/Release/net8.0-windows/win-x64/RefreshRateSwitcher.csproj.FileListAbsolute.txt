@@ -1,0 +1,17 @@
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.exe
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.deps.json
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.runtimeconfig.json
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.dll
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.pdb
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.Form1.resources
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.csproj.GenerateResource.cache
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.AssemblyInfoInputs.cache
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.AssemblyInfo.cs
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.csproj.CoreCompileInputs.cache
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.sourcelink.json
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.dll
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\refint\RefreshRateSwitcher.dll
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.pdb
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\RefreshRateSwitcher.genruntimeconfig.cache
+D:\source\RefreshRateSwitcher\obj\Release\net8.0-windows\win-x64\ref\RefreshRateSwitcher.dll

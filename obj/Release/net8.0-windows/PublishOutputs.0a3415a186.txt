@@ -1,0 +1,5 @@
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\publish\RefreshRateSwitcher.exe
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\publish\RefreshRateSwitcher.dll
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\publish\RefreshRateSwitcher.deps.json
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\publish\RefreshRateSwitcher.runtimeconfig.json
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\publish\RefreshRateSwitcher.pdb

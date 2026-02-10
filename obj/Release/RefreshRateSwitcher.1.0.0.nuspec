@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>RefreshRateSwitcher</id>
+    <version>1.0.0</version>
+    <authors>RefreshRateSwitcher</authors>
+    <icon>RefreshRateSwitcher.png</icon>
+    <description>Package Description</description>
+    <repository type="git" commit="31db09871fd7d931b13e93b494682374c2dac5e1" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0" />
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.runtimeconfig.json" target="lib\net8.0-windows7.0\RefreshRateSwitcher.runtimeconfig.json" />
+    <file src="D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\RefreshRateSwitcher.dll" target="lib\net8.0-windows7.0\RefreshRateSwitcher.dll" />
+    <file src="D:\source\RefreshRateSwitcher\resources\RefreshRateSwitcher.png" target="\resources\RefreshRateSwitcher.png" />
+  </files>
+</package>

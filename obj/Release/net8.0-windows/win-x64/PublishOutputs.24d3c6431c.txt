@@ -1,0 +1,2 @@
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\publish\RefreshRateSwitcher.pdb
+D:\source\RefreshRateSwitcher\bin\Release\net8.0-windows\win-x64\publish\RefreshRateSwitcher.exe
